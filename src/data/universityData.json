@@ -1,0 +1,67 @@
+{
+  "courses": [
+    {
+      "id": "pcmb",
+      "title": "PCMB",
+      "subtitle": "Physics · Chemistry · Mathematics · Biology",
+      "features": [
+        "For aspiring medical professionals and scientists",
+        "Advanced Biology & Human Anatomy labs",
+        "Dedicated NEET preparation coaching",
+        "Research methodology workshops",
+        "Strong foundation in life sciences & analytical thinking"
+      ]
+    },
+    {
+      "id": "pcmc",
+      "title": "PCMC",
+      "subtitle": "Physics · Chemistry · Mathematics · Computer Science",
+      "features": [
+        "Geared towards future engineers and tech innovators",
+        "Modern CS lab with industry-grade hardware",
+        "JEE Main & Advanced focused training",
+        "Competitive programming bootcamps",
+        "Logical reasoning, algorithms, and digital principles"
+      ]
+    },
+    {
+      "id": "ceba",
+      "title": "CEBA",
+      "subtitle": "Commerce · Economics · Business Studies · Accountancy",
+      "features": [
+        "The pathway for future entrepreneurs and finance pros",
+        "CA/CMA foundation integrated modules",
+        "Live stock market simulation lab",
+        "Entrepreneurship incubation cell",
+        "Master commerce and economic strategy"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "year": "1995",
+      "title": "Trust Foundation",
+      "description": "The visionary founders established the Shree Sigandooreswari Educational Trust with a pledge to make high-quality pre-university education accessible."
+    },
+    {
+      "year": "2002",
+      "title": "State Board Recognition",
+      "description": "Officially recognized by the Karnataka Pre-University Education Board, opening doors for the first batch of 500 science and commerce scholars."
+    },
+    {
+      "year": "2010",
+      "title": "New Campus Wing",
+      "description": "Inauguration of the state-of-the-art Science block, featuring dedicated laboratories for Physics, Chemistry, and Biology, equipped to international standards."
+    },
+    {
+      "year": "2018",
+      "title": "Excellence Awards",
+      "description": "Ranked among the top 10 PUC colleges in the district, achieving a record-breaking 98% pass rate with over 150 distinctions."
+    },
+    {
+      "year": "2024",
+      "title": "Digital Transformation",
+      "description": "Complete overhaul of the campus infrastructure, integrating Smart Classrooms and AI-assisted learning hubs for all academic streams."
+    }
+  ]
+}

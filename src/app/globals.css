@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+  
+  /* Custom Design Tokens */
+  --color-surface: #0F0F0F;
+  --color-surface-hover: #1A1A1A;
+  --color-accent: #EAFC69;
+  --color-muted: #A1A1A1;
+  --color-border: #262626;
+}
+
+:root {
+  --background: #000000;
+  --foreground: #ffffff;
+}
+
+/* CRITICAL: Ensure no gaps for fixed backgrounds */
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Prevent horizontal overflow from 100vw on scrollbar-visible pages */
+html {
+  overflow-x: clip; /* clip doesn't create a containing block like hidden does */
+}
+
+/* ── 3D Flip Card ── */
+.flip-card-container {
+  perspective: 1000px;
+}
+
+.flip-card-inner {
+  position: relative;
+  transition: transform 0.6s ease;
+  transform-style: preserve-3d;
+}
+
+.flip-card-container:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  inset: 0;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.flip-card-back {
+  transform: rotateY(180deg);
+}
+
+/* ── Hero Background Pulse ── */
+@keyframes heroPulse {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.hero-pulse-bg {
+  background: linear-gradient(
+    -45deg,
+    #0f172a,
+    #1e1b4b,
+    #0c0a3e,
+    #172554,
+    #1e1b4b,
+    #0f172a
+  );
+  background-size: 400% 400%;
+  animation: heroPulse 12s ease infinite;
+}
